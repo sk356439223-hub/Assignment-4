@@ -1,0 +1,7 @@
+.recipe-card {
+    border: 3px solid red;
+    padding: 20px;
+    width: 300px;
+    background-color: #fff3e0;
+    font-family: Arial;
+}
